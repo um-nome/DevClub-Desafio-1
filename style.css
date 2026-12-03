@@ -5,79 +5,173 @@
     font-family: 'Montserrat', sans-serif;
 }
 
-header {
-    word-spacing: 2vw;
-    margin-left: 2vw;
-    margin-top: 1%;
+@media (orientation: portrait) {
+
+    header {
+        width: 97.5vw;
+        height: 5vh;
+        margin: 1.25% 0 0 1.25%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-shrink: 0;
+        background-color: rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+    }
+
+    .a-header {
+        display: inline-block;
+        font-weight: 600;
+        font-size: 3.25vw;
+        color: rgba(152, 157, 156, 1);
+        cursor: pointer;
+    }
+
+    #button-header {
+        width: 12.5vw;
+        height: 75%;
+        background-color: rgba(102, 90, 225, 1);
+        color: rgba(255, 255, 255, 1);
+        border: none;
+        border-radius: 20.5px;
+        font-weight: 600;
+        font-size: 2.8vw;
+        cursor: pointer;
+    }
+
+    img {
+        margin: 2vh 0 0 5vw;
+        width: 90vw;
+        height: auto;
+    }
+
+    section {
+        margin: 2vh 0 0 12.25vw;
+    }
+
+    #h1-we-care {
+        line-height: 0.6;
+        font-size: 15vw;
+        font-weight: 900;
+        color: rgba(81, 81, 81, 1);
+    }
+
+    #h1-about-your-pet {
+        margin: 0 0 1vh 0;
+        font-size: 9vw;
+        font-weight: 500;
+        text-decoration: underline;
+        color: rgba(81, 81, 81, 1);
+    }
+
+    p {
+        width: 85%;
+        text-align: center;
+        font-size: 4vw;
+        font-weight: 400;
+        color: rgba(132, 132, 132, 1);
+    }
+
+    #button-main {
+        margin: 1.3vh 0 1.3vh 27.75vw;
+        width: 20vw;
+        height: 4.5vh;
+        border: none;
+        border-radius: 25px;
+        background-color: rgba(173, 255, 0, 1);
+        box-shadow: 0.75vh 0.75vh 0.700vh rgba(0, 0, 0, 0.25);
+        font-weight: 700;
+        font-size: 2vw;
+        color: rgba(0, 0, 0, 1);
+        cursor: pointer;
+    }
+
 }
 
-.a-header {
-    display: inline-block;
-    font-weight: 600;
-    font-size: 2.8vw;
-    color: rgba(152, 157, 156, 1);
-    cursor: pointer;
-}
+@media (orientation: landscape) {
 
-#button-header {
-    width: 12.5vw;
-    height: 7vh;
-    background-color: rgba(102, 90, 225, 1);
-    box-shadow: 0.75vh 0.75vh 0.700vh rgba(0, 0, 0, 0.25);
-    color: rgba(255, 255, 255, 1);
-    border: none;
-    border-radius: 20.5px;
-    font-weight: 600;
-    font-size: 2.8vw;
-    cursor: pointer;
-}
+    header {
+        width: 90vw;
+        height: 10vh;
+        margin: 1.25vh 0 0 5vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-shrink: 0;
+        background-color: rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+    }
 
-main {
-    margin: 5vh 0 0 2vw;
-    display: flex;
-}
+    .a-header {
+        display: inline-block;
+        font-weight: 600;
+        font-size: 2.8vw;
+        color: rgba(152, 157, 156, 1);
+        cursor: pointer;
+    }
 
-img {
-    width: 50vw;
-    height: auto;
-}
+    #button-header {
+        width: 12.5vw;
+        height: 75%;
+        background-color: rgba(102, 90, 225, 1);
+        color: rgba(255, 255, 255, 1);
+        border: none;
+        border-radius: 20.5px;
+        font-weight: 600;
+        font-size: 2.8vw;
+        cursor: pointer;
+    }
 
-section {
-    margin: 8vh 0 0 8vw;
-}
+    main {
+        display: flex;
+    }
 
-#h1-we-care {
-    font-size: 7.5vw;
-    font-weight: 900;
-    color: rgba(81, 81, 81, 1);
-}
+    img {
+        margin: 2vh 0 2vh 5vw;
+        width: 45%;
+        height: auto;
+        flex-shrink: 0;
+    }
 
-#h2-about-your-pet {
-    margin: -5vh 0 2.5vh 0;
-    font-size: 4.25vw;
-    font-weight: 500;
-    text-decoration: underline;
-    color: rgba(81, 81, 81, 1);
-}
+    section {
+        margin: 15vh 0 0 6.5vw;
+    }
 
-p {
-    margin-bottom: 3.5vh;
-    width: 85%;
-    text-align: center;
-    font-size: 1.5vw;
-    font-weight: 400;
-    color: rgba(132, 132, 132, 1);
-}
+    #h1-we-care {
+        line-height: 0.6;
+        font-size: 7vw;
+        font-weight: 900;
+        color: rgba(81, 81, 81, 1);
+    }
 
-#button-main {
-    width: 15vw;
-    height: 10vh;
-    border: none;
-    border-radius: 25px;
-    background-color: rgba(173, 255, 0, 1);
-    box-shadow: 0.75vh 0.75vh 0.700vh rgba(0, 0, 0, 0.25);
-    font-weight: 700;
-    font-size: 2vw;
-    color: rgba(0, 0, 0, 1);
-    cursor: pointer;
+    #h1-about-your-pet {
+        margin: 0 0 2vh 0;
+        font-size: 4.2vw;
+        font-weight: 500;
+        text-decoration: underline;
+        color: rgba(81, 81, 81, 1);
+    }
+
+    p {
+        margin-bottom: 3.5vh;
+        width: 85%;
+        text-align: center;
+        font-size: 1.5vw;
+        font-weight: 400;
+        color: rgba(132, 132, 132, 1);
+    }
+
+    #button-main {
+        width: 15vw;
+        height: 15%;
+        border: none;
+        border-radius: 25px;
+        background-color: rgba(173, 255, 0, 1);
+        box-shadow: 0.75vh 0.75vh 0.700vh rgba(0, 0, 0, 0.25);
+        font-weight: 700;
+        font-size: 2.5vw;
+        color: rgba(0, 0, 0, 1);
+        cursor: pointer;
+    }
+
 }
